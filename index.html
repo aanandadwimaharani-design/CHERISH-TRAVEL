@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CHERISH TRAVEL | Premium Flight Booking</title>
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Segoe UI", Arial, sans-serif;
+                background: #f5f7fb;
+                color: #273449;
+                line-height: 1.7;
+            }
+
+            header {
+                background: linear-gradient(135deg, #102c54, #2765a5);
+                color: white;
+                text-align: center;
+                padding: 75px 20px;
+            }
+
+            header h1 {
+                font-size: 42px;
+                letter-spacing: 2px;
+                margin-bottom: 10px;
+            }
+
+            header h2 {
+                font-weight: 400;
+                font-size: 22px;
+            }
+
+            header p {
+                margin-top: 15px;
+                color: #dce8f5;
+            }
+
+            .badges {
+                margin-top: 25px;
+            }
+
+            .badges span {
+                display: inline-block;
+                background: white;
+                color: #173c68;
+                padding: 7px 14px;
+                border-radius: 20px;
+                margin: 5px;
+                font-size: 13px;
+                font-weight: bold;
+            }
+
+            .container {
+                max-width: 1100px;
+                margin: 40px auto;
+                padding: 0 20px;
+            }
+
+            section {
+                background: white;
+                padding: 30px;
+                margin-bottom: 25px;
+                border-radius: 12px;
+                box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+            }
+
+            h2 {
+                color: #174b80;
+                margin-bottom: 20px;
+                border-bottom: 2px solid #e7edf5;
+                padding-bottom: 10px;
+            }
+
+            h3 {
+                color: #2765a5;
+                margin: 20px 0 10px;
+            }
+
+            p {
+                margin-bottom: 12px;
+            }
+
+            ul {
+                padding-left: 25px;
+                margin-bottom: 15px;
+            }
+
+            li {
+                margin-bottom: 7px;
+            }
+
+            .feature-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+                gap: 15px;
+            }
+
+            .feature {
+                background: #f4f7fb;
+                padding: 20px;
+                border-radius: 10px;
+                border-left: 4px solid #2765a5;
+            }
+
+            .feature h3 {
+                margin-top: 0;
+            }
+
+            .tech-grid {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .tech {
+                background: #eaf1fa;
+                color: #174b80;
+                padding: 12px 20px;
+                border-radius: 8px;
+                font-weight: bold;
+            }
+
+            .gallery {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+
+            .gallery img {
+                width: 100%;
+                border-radius: 9px;
+                border: 1px solid #e0e6ef;
+            }
+
+            .gallery p {
+                font-weight: 600;
+                margin-top: 8px;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin: 15px 0;
+            }
+
+            th,
+            td {
+                border: 1px solid #e1e7ef;
+                padding: 12px;
+                text-align: left;
+            }
+
+            th {
+                background: #edf3fa;
+                color: #174b80;
+            }
+
+            pre {
+                background: #172438;
+                color: #e8f0fa;
+                padding: 20px;
+                border-radius: 9px;
+                overflow-x: auto;
+                margin: 15px 0;
+                white-space: pre-wrap;
+            }
+
+            code {
+                font-family: Consolas, monospace;
+            }
+
+            .developer {
+                text-align: center;
+            }
+
+            .developer a {
+                color: #2765a5;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+            footer {
+                background: #102c54;
+                color: white;
+                text-align: center;
+                padding: 30px 15px;
+            }
+
+            @media (max-width: 600px) {
+                header h1 {
+                    font-size: 30px;
+                }
+
+                section {
+                    padding: 20px;
+                }
+
+                table {
+                    font-size: 13px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1>✈️ CHERISH TRAVEL</h1>
+            <h2>Premium Flight Booking System</h2>
+            <p>Platform Pemesanan Tiket Pesawat Modern</p>
+            <p>
+                Project Ujian Tengah Semester (UTS) — Pemrograman Web dengan
+                Laravel
+            </p>
+
+            <div class="badges">
+                <span>Laravel 10</span>
+                <span>PHP 8.1+</span>
+                <span>MySQL 8.0</span>
+                <span>Tailwind CSS 3</span>
+            </div>
+        </header>
+
+        <div class="container">
+            <section>
+                <h2>📖 Tentang Project</h2>
+                <p>
+                    <b>CHERISH TRAVEL</b> adalah platform reservasi tiket
+                    penerbangan modern yang dibangun menggunakan framework
+                    <b>Laravel</b>. Aplikasi ini menggabungkan kemudahan
+                    teknologi dengan sentuhan kemewahan dan pelayanan berkelas
+                    untuk pengalaman pemesanan tiket pesawat yang optimal.
+                </p>
+
+                <h3>🎯 Tujuan</h3>
+                <p>
+                    Membangun sistem pemesanan tiket pesawat berbasis web yang
+                    mencakup:
+                </p>
+                <ul>
+                    <li>
+                        Pencarian dan pemesanan penerbangan domestik dan
+                        internasional.
+                    </li>
+                    <li>Penerbitan E-Ticket resmi dengan QR Code.</li>
+                    <li>Dashboard admin untuk manajemen data penerbangan.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>✨ Fitur Utama</h2>
+
+                <h3>🌐 Halaman Publik (User)</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <h3>🏠 Beranda</h3>
+                        <p>
+                            Landing page dengan promo, destinasi domestik dan
+                            internasional, serta maskapai rekanan.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>🔍 Pencarian Penerbangan</h3>
+                        <p>
+                            Pencarian berdasarkan kota asal, tujuan, tanggal,
+                            dan jumlah penumpang.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>📝 Pemesanan Tiket</h3>
+                        <p>
+                            Form pemesanan dengan data pemesan, penumpang,
+                            pilihan kursi, dan bagasi.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>🎫 E-Ticket</h3>
+                        <p>
+                            Tiket elektronik dengan kode booking (PNR) dan QR
+                            Code.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>📞 Kontak</h3>
+                        <p>Halaman hubungi kami dengan form kontak.</p>
+                    </div>
+                </div>
+
+                <h3>🔐 Dashboard Admin</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <h3>📊 Dashboard</h3>
+                        <p>
+                            Ringkasan bisnis, statistik pemesanan, grafik
+                            pendapatan, dan transaksi terbaru.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>📋 Manajemen Pemesanan</h3>
+                        <p>
+                            Pengelolaan data booking pelanggan dengan filter dan
+                            pencarian.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>✈️ Manajemen Penerbangan</h3>
+                        <p>CRUD data penerbangan dengan 868+ rute tersedia.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🏢 Manajemen Maskapai</h3>
+                        <p>Pengelolaan 12+ maskapai mitra.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🛫 Manajemen Bandara</h3>
+                        <p>
+                            Pengelolaan 22+ bandara domestik dan internasional.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <h3>📈 Laporan</h3>
+                        <p>
+                            Laporan transaksi dengan filter, cetak, dan export
+                            Excel.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>📸 Screenshot Aplikasi</h2>
+                <h3>Halaman Publik</h3>
+                <div class="gallery">
+                    <div>
+                        <img src="screenshots/01-homepage.jpg" alt="Homepage" />
+                        <p>Beranda (Homepage)</p>
+                    </div>
+                    <div>
+                        <img src="screenshots/02-about.jpg" alt="About" />
+                        <p>Tentang Kami</p>
+                    </div>
+                    <div>
+                        <img src="screenshots/03-contact.jpg" alt="Contact" />
+                        <p>Hubungi Kami</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/04-booking-form.jpg"
+                            alt="Booking"
+                        />
+                        <p>Form Pemesanan Tiket</p>
+                    </div>
+                    <div>
+                        <img src="screenshots/05-eticket.jpg" alt="E-Ticket" />
+                        <p>E-Ticket</p>
+                    </div>
+                </div>
+
+                <h3>Dashboard Admin</h3>
+                <div class="gallery">
+                    <div>
+                        <img
+                            src="screenshots/06-admin-login.png"
+                            alt="Admin Login"
+                        />
+                        <p>Login Admin</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/07-admin-dashboard.jpg"
+                            alt="Dashboard"
+                        />
+                        <p>Dashboard Admin</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/08-admin-pemesanan.jpg"
+                            alt="Pemesanan"
+                        />
+                        <p>Manajemen Pemesanan</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/09-admin-penerbangan.png"
+                            alt="Penerbangan"
+                        />
+                        <p>Manajemen Penerbangan</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/10-admin-maskapai.jpg"
+                            alt="Maskapai"
+                        />
+                        <p>Manajemen Maskapai</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/11-admin-bandara.png"
+                            alt="Bandara"
+                        />
+                        <p>Manajemen Bandara</p>
+                    </div>
+                    <div>
+                        <img
+                            src="screenshots/12-admin-laporan.jpg"
+                            alt="Laporan"
+                        />
+                        <p>Laporan Pemesanan dan Transaksi</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>🛠️ Tech Stack</h2>
+                <div class="tech-grid">
+                    <div class="tech">Laravel 10</div>
+                    <div class="tech">PHP 8.1+</div>
+                    <div class="tech">MySQL 8.0</div>
+                    <div class="tech">Tailwind CSS</div>
+                    <div class="tech">Vite</div>
+                    <div class="tech">Blade</div>
+                    <div class="tech">Laragon</div>
+                </div>
+            </section>
+
+            <section>
+                <h2>🚀 Cara Install & Menjalankan</h2>
+
+                <h3>Prasyarat</h3>
+                <ul>
+                    <li>PHP >= 8.1</li>
+                    <li>Composer</li>
+                    <li>MySQL</li>
+                    <li>Node.js & NPM</li>
+                </ul>
+
+                <h3>Langkah Instalasi</h3>
+                <pre><code># 1. Clone repository
+git clone https://github.com/aanandadwimaharani-design/CHERISH-TRAVEL.git
+cd CHERISH-TRAVEL
+
+# 2. Install dependencies PHP
+composer install
+
+# 3. Install dependencies Node.js
+npm install
+
+# 4. Copy file environment
+cp .env.example .env
+
+# 5. Generate application key
+php artisan key:generate
+
+# 6. Buat database MySQL dengan nama tiket_pesawat
+# Sesuaikan konfigurasi file .env
+
+# 7. Jalankan migrasi & seeder
+php artisan migrate --seed
+
+# 8. Import data penerbangan (opsional)
+# data_penerbangan_cherish.sql
+
+# 9. Jalankan aplikasi
+php artisan serve</code></pre>
+
+                <h3>Akses Aplikasi</h3>
+                <table>
+                    <tr>
+                        <th>Halaman</th>
+                        <th>URL</th>
+                    </tr>
+                    <tr>
+                        <td>Website</td>
+                        <td>http://localhost:8000</td>
+                    </tr>
+                    <tr>
+                        <td>Admin Dashboard</td>
+                        <td>http://localhost:8000/admin</td>
+                    </tr>
+                </table>
+
+                <h3>Akun Admin Default</h3>
+                <table>
+                    <tr>
+                        <th>Field</th>
+                        <th>Value</th>
+                    </tr>
+                    <tr>
+                        <td>Email</td>
+                        <td>admin@cherishtravel.com</td>
+                    </tr>
+                    <tr>
+                        <td>Password</td>
+                        <td>Sesuai seeder</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>📁 Struktur Project</h2>
+                <pre><code>CHERISH-TRAVEL/
+├── app/
+│   ├── Http/Controllers/
+│   │   ├── Admin/
+│   │   ├── AuthController.php
+│   │   ├── BookingController.php
+│   │   └── FlightController.php
+│   ├── Models/
+│   └── Exports/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+├── resources/views/
+│   ├── admin/
+│   ├── booking/
+│   ├── penerbangan/
+│   ├── tiket/
+│   └── home.blade.php
+├── routes/web.php
+├── public/images/airlines/
+└── screenshots/</code></pre>
+            </section>
+
+            <section class="developer">
+                <h2>👩‍💻 Developer</h2>
+                <h3>Aananda Dwi Maharani</h3>
+                <p>Hubungi melalui GitHub:</p>
+                <a
+                    href="https://github.com/aanandadwimaharani-design"
+                    target="_blank"
+                >
+                    @aanandadwimaharani-design
+                </a>
+            </section>
+        </div>
+
+        <footer>
+            <p><b>© 2026 CHERISH TRAVEL.</b></p>
+            <p>Seluruh Hak Cipta Dilindungi Undang-Undang.</p>
+            <p>Project UTS — Pemrograman Web dengan Laravel</p>
+        </footer>
+    </body>
+</html>
