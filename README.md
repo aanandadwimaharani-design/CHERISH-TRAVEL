@@ -1,9 +1,21 @@
+<div align="center">
+
 # ✈️ CHERISH TRAVEL
 
 ### Premium Flight Booking System
+
 **Platform Pemesanan Tiket Pesawat Modern**
 
 *Project Ujian Tengah Semester (UTS) — Pemrograman Web dengan Laravel*
+
+[![Laravel](https://img.shields.io/badge/Laravel-10-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.1+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+
+</div>
+
+---
 
 ## 📖 Tentang Project
 
@@ -20,8 +32,8 @@ Membangun sistem pemesanan tiket pesawat berbasis web yang mencakup:
 ## ✨ Fitur Utama
 
 ### 🌐 Halaman Publik (User)
-Fitur | Deskripsi
-
+| Fitur | Deskripsi |
+|-------|-----------|
 | 🏠 **Beranda** | Landing page dengan promo, destinasi domestik & internasional, maskapai rekanan |
 | 🔍 **Pencarian Penerbangan** | Cari penerbangan berdasarkan kota asal, tujuan, tanggal, dan jumlah penumpang |
 | 📝 **Pemesanan Tiket** | Form pemesanan lengkap dengan data pemesan & penumpang, pilihan kursi, bagasi |
@@ -29,7 +41,8 @@ Fitur | Deskripsi
 | 📞 **Kontak** | Halaman hubungi kami dengan form kontak |
 
 ### 🔐 Dashboard Admin
-Fitur | Deskripsi 
+| Fitur | Deskripsi |
+|-------|-----------|
 | 📊 **Dashboard** | Ringkasan bisnis, statistik pemesanan, grafik pendapatan, transaksi terbaru |
 | 📋 **Manajemen Pemesanan** | Kelola data booking pelanggan dengan filter & pencarian |
 | ✈️ **Manajemen Penerbangan** | CRUD data penerbangan (868+ rute tersedia) |
@@ -87,7 +100,8 @@ Fitur | Deskripsi
 
 ## 🛠️ Tech Stack
 
-Teknologi | Keterangan 
+| Teknologi | Keterangan |
+|-----------|------------|
 | **Laravel 10** | PHP Framework |
 | **PHP 8.1+** | Backend Language |
 | **MySQL 8.0** | Database |
@@ -142,16 +156,18 @@ php artisan serve
 ```
 
 ### Akses Aplikasi
-Halaman | URL 
+| Halaman | URL |
+|---------|-----|
 | **Website** | http://localhost:8000 |
 | **Admin Dashboard** | http://localhost:8000/admin |
 
 ### Akun Admin Default
-Field | Value 
-
+| Field | Value |
+|-------|-------|
 | Email | `admin@cherishtravel.com` |
 | Password | *(sesuai seeder)* |
 
+---
 
 ## 📁 Struktur Project
 
@@ -190,8 +206,10 @@ CHERISH-TRAVEL/
 
 ---
 
+<div align="center">
 
 **© 2026 CHERISH TRAVEL.** Seluruh Hak Cipta Dilindungi Undang-Undang.
 
 *Project UTS — Pemrograman Web dengan Laravel*
 
+</div>
